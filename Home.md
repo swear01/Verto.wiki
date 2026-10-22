@@ -1,1 +1,19 @@
-Welcome to the Verto wiki!
+# Verto
+
+Verto 是一款 Unity 像素跳躍遊戲。**只有一個動作：跳。** 每次成功跳躍，世界換一種顏色（紅→藍→綠→紅）；只有符合目前顏色的方塊會存在，只有符合目前顏色的尖刺與雷射會致命。遊戲內沒有說明文字，規則全靠圖案與顏色傳達。
+
+**線上試玩：** https://verto.5334601.xyz/ （先點一下畫面取得鍵盤焦點）
+
+## 目錄
+
+- [[Mechanics]]：相位循環、方塊、雷射、尖刺、移動平台、水晶、房間
+- [[Levels]]：內建十五關與各自要考的規則
+- [[Level-Design-Principles]]：做關卡的原則與步驟（給想做關卡的同學）
+- [[Level-Ideas-Backlog]]：還沒做的關卡點子
+- [[Developer-Docs]]：開發流程文件（留在 repo）
+
+## 想做自己的關卡？
+
+1. 先讀 [[Level-Design-Principles]]：先想「這間要考什麼」，不是先擺東西。
+2. 到 [[Level-Ideas-Backlog]] 看有沒有現成點子。
+3. 用遊戲內編輯器畫（標題畫面選鉛筆圖示），或在 Unity 開場景。
